@@ -2,7 +2,7 @@
 Research Question
 How do consumer shopping preferences, spending habits, and purchasing behaviors differ between online and in-store shopping?
 
-Analysis
+## Analysis 
 The notebook explores: 
   The distribution of online, in-store, and hybrid shopping preferences 
   Average online and in-store spending values 
@@ -19,3 +19,19 @@ Columns: 25
 Key Columns: age, monthly_income, monthly_online_orders, monthly_store_visits, avg_online_spend, avg_store_spend, tech_savvy_score, and shopping_preference
 
 The dataset also includes information about technology use, payment trust, discount sensitivity, delivery fees, product availability, and other shopping - related attitudes. 
+
+## Results
+
+
+
+
+
+
+## Challenges 
+
+
+
+
+
+
+## Files 
