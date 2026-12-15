@@ -21,6 +21,20 @@ Key Columns: age, monthly_income, monthly_online_orders, monthly_store_visits, a
 The dataset also includes information about technology use, payment trust, discount sensitivity, delivery fees, product availability, and other shopping - related attitudes. 
 
 ## Results
+In our dataset, we found that 86.89% of people preferred shopping in-store, 9.98% preferred shopping online, and 3.13% preferred a hybrid of both. Shoppers who prefer hybrid spend an average of $74304.44 online and $19030.38 in-store. Online preference shoppers spend an average of $76428.96 online and $11190.82 in-store. In-store shoppers average $74348.82 online and $85102.73. 
+
+The age group 65+ has the most shoppers with 2529 in-store preference, 300 online, and 83 hybrids The age group 18-24 has the lowest number of shoppers with 1119 in-store, 123 online, and 45 hybrid. 
+
+Hybrid preference shoppers place an average of 25.38 online orders a month, while online preference shoppers place an average of 28.31 online orders a month and in-store preference shoppers average about 24.24 orders a month. 
+
+With high trust scores being between 8-10, moderate being between 5-7, and low being between 1-4, every age group averages a moderate online payment trust score. 
+
+Shoppers ranked free return importance between 1 and 10. Shoppers with a hybrid preference average return importance to be about 5.49. Online preference averages free return importance to be about 5.43, and in-store averages around 5.46. 
+
+Hybrid, in-store, and online preference shoppers’ average medium sensitivity to making a purchase because an item is discounted. 
+
+After comparing technology skills to monthly online orders, we found that shoppers with higher technology skills do not place more online orders. Shoppers with a technology skill of 1 average about 24.1 monthly online orders, technology skills of 5 average about 24.9 online orders a month, and technology skills of 10 average about 24.7 online orders a month. Shoppers with a technology savvy score of 8 average the highest monthly online orders with 25.5 orders. 
+<img width="468" height="584" alt="image" src="https://github.com/user-attachments/assets/ef5f3889-8858-4113-a4ba-b28d5adac250" />
 
 
 
