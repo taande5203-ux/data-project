@@ -36,10 +36,11 @@ Hybrid, in-store, and online preference shoppers’ average medium sensitivity t
 After comparing technology skills to monthly online orders, we found that shoppers with higher technology skills do not place more online orders. Shoppers with a technology skill of 1 average about 24.1 monthly online orders, technology skills of 5 average about 24.9 online orders a month, and technology skills of 10 average about 24.7 online orders a month. Shoppers with a technology savvy score of 8 average the highest monthly online orders with 25.5 orders. 
 
 ## Challenges 
+We struggled with trying to include the hybrid, trying to figure out when to include it and when to not include it.
 
+We had some difficulty figuring out how to fit functions and loops into our code.
 
-
-
+We had some struggles with getting the code to work correctly and getting the graphs to look correct.
 
 
 ## Files 
